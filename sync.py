@@ -14,7 +14,10 @@ for sheet_name, df in sheets.items():
     df.to_csv(OUTPUT_DIR / csv_name, index=False)
 
 # 2. Stage changes and push only if something changed
-subprocess.run(["git", "add", EXCEL_FILE, str(OUTPUT_DIR), ".gitignore", "sync.py", "sync.bat"], check=True)
+subprocess.run(
+    ["git", "add", EXCEL_FILE, str(OUTPUT_DIR), ".gitignore", "sync.py", "sync.bat", "watch_sync.py", "start_watcher.bat"],
+    check=True,
+)
 status = subprocess.run(["git", "diff", "--cached", "--quiet"])
 
 if status.returncode != 0:
