@@ -1,0 +1,44 @@
+player_id,player_name,team,player_tier,role,bat_hand,bowl_type
+P01,Zawad Abrar,ACME,Pipeline,Batter,RHB,Off
+P03,Shahadat Hossain Dipu,ACME,Pipeline,Batter,RHB,Off
+P04,Ahrar Amin,ACME,Pipeline,Batter,LHB,
+P05,Abdul Gaffar Saqlain,ACME,Pipeline,TBD,TBD,TBD
+P06,Ripon Mondol,ACME,Pipeline,Bowler,RHB,Pace
+P07,Rakibul Hasan,ACME,Pipeline,Bowler,LHB,LAO
+P08,Md Rubel,ACME,Pipeline,TBD,TBD,TBD
+P09,Ruyel Miah,ACME,Pipeline,Bowler,LHB,Pace
+P10,Amite Hasan,ACME,Pipeline,Batter,RHB,
+P11,Mahmudul Hasan Joy,Blue Star,Pipeline,Batter,RHB,Off
+P12,Mahfijul Islam,Blue Star,Pipeline,Batter,RHB,
+P13,Iftakhar Hossain Ifti,Blue Star,Pipeline,Batter,LHB,
+P16,Sofor Ali,Blue Star,Pipeline,TBD,TBD,TBD
+P17,Easin Hossain,Blue Star,Pipeline,TBD,TBD,TBD
+P18,Sadikur Rahman,Blue Star,Pipeline,TBD,TBD,TBD
+P19,Abdur Rahim,Blue Star,Pipeline,TBD,TBD,TBD
+P20,Mohammad Naim Sheikh,Citizens Bank,Pipeline,Batter,LHB,
+P21,Jishan Alam,Citizens Bank,Pipeline,Batter,RHB,Off
+P22,Azizul Hakim Tamim,Citizens Bank,Pipeline,All-Rounder,LHB,Off
+P24,Tofael Ahmed Rayhan,Citizens Bank,Pipeline,All-Rounder,RHB,Pace
+P25,Hasan Murad,Citizens Bank,Pipeline,Bowler,LHB,LAO
+P26,Leon Islam,Citizens Bank,Pipeline,TBD,TBD,TBD
+P27,Anik Debbarma,Citizens Bank,Pipeline,TBD,TBD,TBD
+P33,Musfik Hasan,Fortune,Pipeline,Bowler,RHB,Pace
+P34,Akbar Ali,Fortune,Pipeline,WK,RHB,
+P35,Md Abdullah,Fortune,Pipeline,TBD,TBD,TBD
+P36,Nuhayel Sandeed,Fortune,Pipeline,TBD,TBD,TBD
+P37,Shadhin Islam,Fortune,Pipeline,TBD,TBD,TBD
+P39,Khaled Ahmed,Seven Rings Cement,Pipeline,Bowler,RHB,Pace
+P40,Zakir Hasan,Seven Rings Cement,Pipeline,WK,LHB,
+P42,Sheikh Parvez Jibon,Seven Rings Cement,Pipeline,Bowler,RHB,Off
+P43,Mrittunjoy Chowdhury,Seven Rings Cement,Pipeline,Bowler,LHB,Pace
+P44,Mahfuzur Rahman Rabby,Seven Rings Cement,Pipeline,All-Rounder,LHB,LAO
+P45,Anisul Islam Emon,Seven Rings Cement,Pipeline,Batter,RHB,Off
+P46,Debasish Sarker,Seven Rings Cement,Pipeline,TBD,TBD,TBD
+P47,Tafsir Arafat Tasib,Seven Rings Cement,Pipeline,TBD,TBD,TBD
+P48,Rohanat Doullah Borson,Seven Rings Cement,Pipeline,Bowler,RHB,Pace
+P51,Habibur Rahman Sohan,Walton,Pipeline,Batter,RHB,
+P52,Ariful Islam,Walton,Pipeline,All-Rounder,RHB,Off
+P53,SM Meherob,Walton,Pipeline,All-Rounder,LHB,Off
+P54,Samiun Basir,Walton,Pipeline,TBD,TBD,TBD
+P55,Chowdhury Mohammad Rizwan,Walton,Pipeline,Batter,RHB,
+P58,Iqbal Hossain Emon,Walton,Pipeline,Bowler,RHB,Pace

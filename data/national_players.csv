@@ -1,0 +1,16 @@
+player_id,player_name,team,player_tier,role,bat_hand,bowl_type
+P02,Parvez Hossain Emon,ACME,National,Batter,LHB,
+P14,Mahedi Hasan,Blue Star,National,All-Rounder,RHB,Off
+P15,Nahid Rana,Blue Star,National,Bowler,RHB,Pace
+P23,Jaker Ali Anik,Citizens Bank,National,WK,RHB,
+P28,Towhid Hridoy,Fortune,National,Batter,RHB,
+P29,Najmul Hossain Shanto,Fortune,National,Batter,LHB,Off
+P30,Tanzid Hasan Tamim,Fortune,National,Batter,LHB,
+P31,Ebadot Hossain,Fortune,National,Bowler,RHB,Pace
+P32,Tanvir Islam,Fortune,National,Bowler,LHB,LAO
+P38,Saif Hassan,Seven Rings Cement,National,Batter,RHB,Off
+P41,Shamim Hossain,Seven Rings Cement,National,All-Rounder,LHB,Off
+P49,Mehidy Hasan Miraz,Walton,National,All-Rounder,RHB,Off
+P50,Litton Das,Walton,National,WK,RHB,
+P56,Nasum Ahmed,Walton,National,Bowler,LHB,LAO
+P57,Taskin Ahmed,Walton,National,Bowler,RHB,Pace
